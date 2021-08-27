@@ -37,9 +37,9 @@ load_data(dt.datetime(2015, 8, 27), dt.datetime(2020, 8, 27))
 
 2. These are two different outputs for different dates. 
 
-![default output]()
+![default output](https://github.com/gshiva53/COS30018-102262514/blob/main/snips/Data%20Processing%201/default%20output.PNG)
 
-![dates_changed]()
+![dates_changed](https://github.com/gshiva53/COS30018-102262514/blob/main/snips/Data%20Processing%201/dates_changed.PNG)
 
 ### Dealing with NAN 
 
@@ -129,7 +129,8 @@ for col in feature_columns:
 	assert col in data.columns, f"'{col}' does not exist in the dataframe."
 ```
 
-![feature_columns]()
+![feature_columns](https://github.com/gshiva53/COS30018-102262514/blob/main/snips/Data%20Processing%201/fearture_columns.PNG)
+
 To store the scaler we can simply use a dictionary. 
 
 ```C++
@@ -141,7 +142,7 @@ scaled_data = scaler.fit_transform(data[PRICE_VALUE].values.reshape(-1, 1))
 column_scaler = scaler
 ```
 
-![storing_scaler]()
+![storing_scaler](https://github.com/gshiva53/COS30018-102262514/blob/main/snips/Data%20Processing%201/storing_scaler.PNG)
 
 Then this can be used later and we do not need to remember which scaler we used and we can extend the functionality to use multiple scalers. 
 
