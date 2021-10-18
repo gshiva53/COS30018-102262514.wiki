@@ -175,6 +175,15 @@ The error for this config is too significant.
 **output**: The least error-prone configuration is (1, 1, 0) and hence we will use this configuration for our project. 
 
 ****
+### Ensembling both models 
+14. We can average our predictions from both the models. This is one approach to make predictions. 
+```
+combined_prediction = (prediction[-1] + model_predictions[-1])/2
+print(f"Prediction using ensemble approach: {combined_prediction}")
+```
+![ensemble_approach]()
+
+****
 
 This concludes our task and we have successfully developed an ensemble approach to predicting the stock prices.   
 
