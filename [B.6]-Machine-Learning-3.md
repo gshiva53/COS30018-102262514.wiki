@@ -181,7 +181,7 @@ The error for this config is too significant.
 combined_prediction = (prediction[-1] + model_predictions[-1])/2
 print(f"Prediction using ensemble approach: {combined_prediction}")
 ```
-![ensemble_approach]()
+![ensemble_approach](https://github.com/gshiva53/COS30018-102262514/blob/main/snips/Machine%20learning%203/ensemble_prediction.PNG)
 
 ****
 
